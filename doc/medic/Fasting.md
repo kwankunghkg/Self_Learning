@@ -20,9 +20,10 @@ Fasting: The New Investigation (French: Le jeûne, enquête sur un phénomène) 
   https://drive.google.com/file/d/13rHt8I1lT_Fb-wGd9zD38ArvT2on8qNw/view?usp=sharing  
   
   
-	Fasting is the new trend these days. There are different types of fasting methods, from detox to intermittent fasting, embraced by top executives and touted by "health coaches" of all kinds. The fasters walk, some self-proclaimed therapists thrive and arouse suspicion. This film takes a deep dive into a social phenomenon.  
-	Ten years after "Science of Fasting", a brand-new documentary looks at the evolution of fasting, between public enthusiasm and medical skepticism. Recent scientific advances underline the potential benefits of fasting in treating various diseases (type 2 diabetes, autoimmune diseases, hypertension). Fasting induces a metabolic switch favoring autophagy, a self-cleansing mechanism that earned Ohsumi, the man who discovered this process, the Nobel Prize in Physiology or Medicine in 2016. The alternative, intermittent fasting, is attracting growing interest for its therapeutic potential. This documentary tries to answer this question: will fasting become a public health policy as a therapeutic or preventive approach?  
+	Fasting is the new trend these days. There are different types of fasting methods, from detox to intermittent fasting, embraced by top executives and touted by <health coaches> of all kinds. The fasters walk, some self-proclaimed therapists thrive and arouse suspicion. This film takes a deep dive into a social phenomenon.  
+	Ten years after <Science of Fasting>, a brand-new documentary looks at the evolution of fasting, between public enthusiasm and medical skepticism. Recent scientific advances underline the potential benefits of fasting in treating various diseases (type 2 diabetes, autoimmune diseases, hypertension). Fasting induces a metabolic switch favoring autophagy, a self-cleansing mechanism that earned Ohsumi, the man who discovered this process, the Nobel Prize in Physiology or Medicine in 2016. The alternative, intermittent fasting, is attracting growing interest for its therapeutic potential. This documentary tries to answer this question: will fasting become a public health policy as a therapeutic or preventive approach?  
   
+----------------------------------------    
   
 Eric Verdin, M.D., is the president, CEO, and professor at the Buck Institute for Research on Aging in Novato, California, where he has led the institute since 2016 and runs the Verdin Lab. A Belgian-born physician-scientist and professor at UCSF, he focuses on geroscience, healthspan, and how metabolism and epigenetics drive aging.  
   
@@ -41,6 +42,9 @@ contraindications
 Neurotrophic factors are small soluble proteins and peptides that support the growth, survival, and differentiation of neurons. In the mature nervous system, they maintain existing neurons, promote synaptic plasticity, and help regulate learning and memory.  
   
 Neurotrophic factors are proteins that support neuron survival, growth, and synaptic plasticity, and their disrupted signaling plays a key role in the synaptic loss and cognitive decline of Alzheimer's disease. In Alzheimer's, reduced neurotrophic support—most notably lower brain-derived neurotrophic factor (BDNF) in the hippocampus and cortex—interacts with amyloid-β and tau pathology, while researchers are testing gene therapy, small-molecule mimetics, and blood–brain barrier delivery methods to restore neuronal function.  
+  
+  
+----------------------------------------    
   
 Alzheimer's disease (AD)  
   https://en.wikipedia.org/wiki/Alzheimer%27s_disease  
