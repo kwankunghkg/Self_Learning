@@ -7,7 +7,7 @@ Fasting
 ----------------------------------------    
     
 updated    
-last : 2026-12-01_08:22(UTC+8)    
+last : 2026-12-01_10:26(UTC+8)    
 prev : 2026-12-01_08:22(UTC+8)    
     
 ----------------------------------------    
@@ -21,6 +21,7 @@ Fasting: The New Investigation (French: Le jeûne, enquête sur un phénomène) 
   
   
   Fasting is the new trend these days. There are different types of fasting methods, from detox to intermittent fasting, embraced by top executives and touted by 'health coaches' of all kinds. The fasters walk, some self-proclaimed therapists thrive and arouse suspicion. This film takes a deep dive into a social phenomenon.  
+  
   Ten years after 'Science of Fasting', a brand-new documentary looks at the evolution of fasting, between public enthusiasm and medical skepticism. Recent scientific advances underline the potential benefits of fasting in treating various diseases (type 2 diabetes, autoimmune diseases, hypertension). Fasting induces a metabolic switch favoring autophagy, a self-cleansing mechanism that earned Ohsumi, the man who discovered this process, the Nobel Prize in Physiology or Medicine in 2016. The alternative, intermittent fasting, is attracting growing interest for its therapeutic potential. This documentary tries to answer this question: will fasting become a public health policy as a therapeutic or preventive approach?  
   
 ----------------------------------------    
@@ -60,7 +61,47 @@ Parkinson's disease dementia (PDD)
     
 ----------------------------------------    
     
-    
+1. diet膳食 (prevent防止 glucose血糖 spikes飆升)  
+2. rest休息/sleep睡眠  
+3. stress壓力  
+4. exercise運動  
+  
+Chronic慢性 diseases病 start始 from於 blood血 vessel管 ageing老化.  
+Hidden隱 sugar糖 => public公共 health健康 enemy敵人 number第 one一.  
+  
+BBC - shocking amount of sugar hiding in your food  
+  https://youtu.be/eKQWFJmCWZE  
+BBC  Jun 6, 2018  
+  
+粥比白飯更容易消化，更容易導致血糖飊升，只適宜在消化力弱時進食。考試期間食意大利麵代替白飯，慢慢釋放糖粉，頭腦更清醒。  
+  
+防止血糖飊升導致慢性血管發炎(及多種慢性病 '糖尿/中風/癌/腦退化')方法 :  
+1• 多食新鮮蔬果  
+2• 慢慢嘴嚼(有助消化及飽腹感/在口腔升溫 不會生冷傷胃)  
+3• 粗糧(糙米/番薯/麥皮)代替精製糧(白米/粉/麵/麭)  
+4• 先食菜，再食小量肉(魚/雞)，最後食飯  
+5• 午晩一日兩餐  
+6• 餐後慢步  
+7• 間中停餐一日(消化系統休息/全身細胞復修活化)  
+8• 多喝清水 多練肌肉  
+祝健康強壯長壽  
+   
+零距離科學3 血糖危機解密 Glucose Spike 20170728  
+零距離科學4 幽靈血管 Ghost Blood Vessel 20180907  
+健康日記 EP44 微絲血管 幽靈血管  
+恐怖醫學 EP106 血管搏動 乙型澱粉樣蛋白 白藜蘆醇 骨橋蛋白 內臟脂肪  
+零距離科學3 長壽之謎 20170721  
+零距離科學2 衰老的秘密 20161216  
+零距離科學 辟谷之謎 Science of Fasting  
+  https://www.youtube.com/watch?v=im5qNECdDbk&t=680s&list=PLk52L1NCT7L3oSLf4xVufDgk18SQ1JFNC&index=9  
+ 
+Arte (France) Science of Fasting (ENGlish) ...  
+  https://youtu.be/t1b08X-GvRs  
+零距離科學 辟谷之謎 Science of Fasting (CANtonese+ChiSub)  
+  https://bit.ly/2EavcYL  
+  
+Fasting - more powerful than any drug on earth - Cancer FASTing Longevity 抗癌 節食 長壽  
+  http://weshare.hk/kwankung/articles/4637245    
     
 ----------------------------------------    
     
