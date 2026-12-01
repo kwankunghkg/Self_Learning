@@ -16,7 +16,7 @@ prev : 2026-12-01_08:22(UTC+8)
 Fasting: The New Investigation (French: Le jeûne, enquête sur un phénomène) is a documentary co-produced by Nilaya Productions and ARTE France that examines fasting as both a growing social trend and a potential medical therapy. Directed by Sylvie Gilman and Thierry de Lestrade, it first broadcast on ARTE in January 2025 and runs roughly 52 to 60 minutes depending on the cut.  
   https://distribution.arte.tv/fiche/Le_jeune__enquete_sur_un_phenomene  
   
-'_ArteFrance_Fasting The New Investigation_20260904_012500_096_Eng_1080H265cfr30MP3q5_.mkv' 515MByte  
+'_ArteFrance_Fasting The New Investigation_20260904_012500_096_Eng_1080H265cfr30MP3q5_.mkv' 60m30s 515MByte  
   https://drive.google.com/file/d/13rHt8I1lT_Fb-wGd9zD38ArvT2on8qNw/view?usp=sharing  
   
   
